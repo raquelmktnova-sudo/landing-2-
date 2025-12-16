@@ -9,7 +9,7 @@ export const WhyChooseUs: React.FC = () => {
           ¿Por qué elegir <span className="text-brand-600">Novaterra?</span>
         </h2>
         <p className="text-gray-600 text-lg">
-          Somos especialistas en San Vicente del Raspeig con años de experiencia y cientos de propietarios satisfechos.
+          Somos especialistas en San Vicente, Alicante, El Campello, Mutxamel y Sant Joan d'Alacant, con años de experiencia y propietarios satisfechos.
         </p>
       </div>
 
@@ -22,7 +22,7 @@ export const WhyChooseUs: React.FC = () => {
             <div>
                 <h3 className="text-xl font-bold text-gray-900 mb-3">Experiencia Local Comprobada</h3>
                 <p className="text-gray-600">
-                    Conocemos cada calle de San Vicente. No somos una franquicia impersonal, somos expertos en tu barrio, lo que nos permite valorar tu casa con precisión quirúrgica.
+                    Conocemos cada calle de San Vicente y L'Alacantí. No somos una franquicia impersonal, somos expertos en tu zona, lo que nos permite valorar tu casa con precisión quirúrgica.
                 </p>
             </div>
         </div>

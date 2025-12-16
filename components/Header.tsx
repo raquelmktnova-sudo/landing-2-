@@ -18,11 +18,11 @@ export const Header: React.FC = () => {
       
       <div className="flex items-center gap-4">
         <a 
-          href="tel:+34965000000" 
+          href="tel:+34965669631" 
           className="hidden md:flex items-center gap-2 text-gray-600 hover:text-brand-600 font-medium transition-colors"
         >
           <Phone size={18} />
-          <span>965 000 000</span>
+          <span>965 66 96 31</span>
         </a>
         <button 
           onClick={scrollToForm}

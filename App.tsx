@@ -5,7 +5,6 @@ import { LeadForm } from './components/LeadForm';
 import { WhyRequest } from './components/WhyRequest';
 import { WhyChooseUs } from './components/WhyChooseUs';
 import { Services } from './components/Services';
-import { Testimonials } from './components/Testimonials';
 import { FooterContact } from './components/FooterContact';
 
 function App() {
@@ -19,7 +18,6 @@ function App() {
         <WhyRequest />
         <WhyChooseUs />
         <Services />
-        <Testimonials />
         <FooterContact />
       </main>
     </div>

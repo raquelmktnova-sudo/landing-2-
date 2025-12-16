@@ -13,16 +13,16 @@ export const Hero: React.FC = () => {
       <div className="absolute inset-0 z-0">
         <img 
           src="https://picsum.photos/1920/1080?grayscale&blur=2" 
-          alt="San Vicente del Raspeig" 
+          alt="San Vicente del Raspeig y Alicante" 
           className="w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-gray-50"></div>
       </div>
 
-      <div className="relative z-10 max-w-3xl mx-auto flex flex-col items-center">
+      <div className="relative z-10 max-w-4xl mx-auto flex flex-col items-center">
         <div className="inline-flex items-center gap-1 bg-brand-600/90 text-white px-3 py-1 rounded-full text-xs font-semibold mb-6 uppercase tracking-wider backdrop-blur-sm">
           <MapPin size={12} />
-          Especialistas en San Vicente del Raspeig
+          San Vicente · Alicante · El Campello · Mutxamel · Sant Joan
         </div>
         
         <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 leading-tight drop-shadow-lg">

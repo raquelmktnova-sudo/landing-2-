@@ -13,7 +13,7 @@ export const FooterContact: React.FC = () => {
               <div className="bg-white text-brand-600 p-3 rounded-full mb-4">
                 <Phone size={24} />
               </div>
-              <p className="font-semibold text-lg">965 000 000</p>
+              <p className="font-semibold text-lg">965 66 96 31</p>
               <p className="text-brand-100 text-sm">Lunes a Viernes 9h - 20h</p>
             </div>
 
@@ -21,7 +21,7 @@ export const FooterContact: React.FC = () => {
               <div className="bg-white text-brand-600 p-3 rounded-full mb-4">
                 <Mail size={24} />
               </div>
-              <p className="font-semibold text-lg">info@novaterra.es</p>
+              <p className="font-semibold text-lg break-all">info@novaterra-home.com</p>
               <p className="text-brand-100 text-sm">Respondemos rápido</p>
             </div>
 
